@@ -4,7 +4,6 @@ Moonrabbit is a low resource, terminal/ncurses file manager written in C. Ranger
 My goal was to keep it efficient and tiny by using only the absolute minimum amount of memory required. I also wanted to avoid using any libraries aside from ncurses and syscalls/c libs, and to keep the config file/syntax simple.  
 It should run on any Posix system.  
 Keybindings are vim for the most part. They are detailed further below.  
-The name Moonrabbit comes from the Touhou game series.  
 
 <br>
 <img "align="center" height="350px" width="auto" src="../assets/moonrabbit.gif?raw=true">  
